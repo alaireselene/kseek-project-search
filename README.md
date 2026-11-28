@@ -1,5 +1,7 @@
 # KSeek Project Search
 
+[Xem video demo](demo.mp4) · Tìm file nguồn trong một repo mới và lọc file sinh ra theo `.gitignore`.
+
 KSeek thêm cú pháp `f` vào KRunner để tìm gần đúng file và thư mục trong `~/Projects` bằng fd và fzf. Bản repo ghim payload RPM upstream KSeek 1.3.0 cho Fedora x86_64 và cài payload vào dữ liệu người dùng, không thay thế gói hệ thống. [Trình cài với phiên bản và checksum](install.sh)
 
 ## Điều kiện
